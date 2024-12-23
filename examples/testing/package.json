@@ -4,10 +4,10 @@
   "license": "MIT",
   "main": "index.js",
   "scripts": {
-    "build": "yarn build:server && yarn build:payload",
-    "build:payload": "PAYLOAD_CONFIG_PATH=src/payload.config.ts payload build",
-    "build:server": "tsc",
-    "dev": "nodemon",
+    "build": "node init && yarn build:server && yarn build:payload",
+    "build:payload": "node init && PAYLOAD_CONFIG_PATH=src/payload.config.ts payload build",
+    "build:server": "node init && tsc",
+    "dev": "node init && nodemon",
     "generate:types": "PAYLOAD_CONFIG_PATH=src/payload.config.ts payload generate:types",
     "serve": "PAYLOAD_CONFIG_PATH=dist/payload.config.js NODE_ENV=production node dist/server.js",
     "test": "jest --forceExit --detectOpenHandles"
