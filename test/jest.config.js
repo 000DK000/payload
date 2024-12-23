@@ -22,4 +22,4 @@ const customJestConfig = {
   },
 }
 
-export default customJestConfig
+export default customJestConfig;
