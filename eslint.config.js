@@ -91,4 +91,4 @@ export default [
       'no-restricted-exports': 'off',
     },
   },
-]
+];

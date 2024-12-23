@@ -52,4 +52,4 @@ if (process.env.CI) {
   baseJestConfig.reporters.push(['github-actions', { silent: false }], 'summary')
 }
 
-export default baseJestConfig
+export default baseJestConfig;
