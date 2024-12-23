@@ -14,4 +14,4 @@ const customJestConfig = {
   verbose: true,
 }
 
-export default customJestConfig
+export default customJestConfig;
